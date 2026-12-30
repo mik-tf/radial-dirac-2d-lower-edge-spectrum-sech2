@@ -1,0 +1,33 @@
+{
+  "title": "Exact lower-edge threshold spectrum, endpoint classification, and certified hyperbolic-secant enclosure for two-dimensional radial massive Dirac wells",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/radial-dirac-2d-lower-edge-spectrum-sech2",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>We determine the exact lower-edge (E = -m) bound-state coupling spectrum for a single-valley two-dimensional radial massive Dirac fermion (m &gt; 0) in an attractive electrostatic well V(r) = -v W(r) (v &gt; 0, W &gt; 0) across all integer angular channels l = kappa - 1/2. For the Lorentzian well W(r) = (1 + r^2)^{-1}, an algebraic Jacobi pullback yields the exact threshold coupling tower v_n(l) = A + m + sqrt(m^2 + 2mA + (l+1)^2) (A = 2n + |l| + 1, n &gt;= 0) and the universal all-mass channel pairing v_n(-l - 2) = v_{n+1}(l) (l &gt;= 0). Asymptotic analysis classifies L^2((0, infinity), r dr)^2 normalizability sharply by s = sqrt((l+1)^2 + 2mv) &gt; 1, showing that only l = -1 fails when 2m(A + 1) &lt;= 1. Via the threshold quadratic form H_v and gap Schur complement H_{v,delta} (E = -m + delta, delta -&gt; 0+), the negative Morse index counts {n &gt;= 0 : v_n(l) &lt; v} and transfers monotonically to W_1 &lt;= W_2. For W(r) = sech^2(r) at m = 1, l = 0, exact polynomial completion of the square and a factorial-tail Gaussian trial bound certify 17/4 &lt; v_0^{sech^2}(0) &lt; 219/50, verified in Lean 4 and zero-libm C99 interval arithmetic.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "https://orcid.org/0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "two-dimensional Dirac operator",
+    "massive fermion",
+    "threshold bound states",
+    "Jacobi polynomials",
+    "endpoint classification",
+    "Schur complement",
+    "interval arithmetic",
+    "Lean 4"
+  ],
+  "language": "eng"
+}

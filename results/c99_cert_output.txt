@@ -1,0 +1,53 @@
+=== 1. Lorentzian Threshold Ladder & Channel Pairing (zero-libm iv) ===
+  m=1/2 l=-2 n=0 : v in [0x1.63f07b357f683p+2, 0x1.63f07b357f684p+2]
+  m=1/2 l=-2 n=1 : v in [0x1p+3, 0x1p+3]
+  m=1/2 l=-1 n=0 : v in [0x1p+2, 0x1p+2]
+  m=1/2 l=-1 n=1 : v in [0x1.a3f07b357f683p+2, 0x1.a3f07b357f684p+2]
+  m=1/2 l=+0 n=0 : v in [0x1.8p+1, 0x1.8p+1]
+  m=1/2 l=+0 n=1 : v in [0x1.63f07b357f683p+2, 0x1.63f07b357f684p+2]
+  m=1/2 l=+1 n=0 : v in [0x1.4p+2, 0x1.4p+2]
+  m=1/2 l=+1 n=1 : v in [0x1.d7d3750b16878p+2, 0x1.d7d3750b16879p+2]
+  m=1/1 l=-2 n=0 : v in [0x1.b504f333f9de6p+2, 0x1.b504f333f9de7p+2]
+  m=1/1 l=-2 n=1 : v in [0x1.2ed9eba16132ap+3, 0x1.2ed9eba16132bp+3]
+  m=1/1 l=-1 n=0 : v in [0x1.4f1bbcdcbfa53p+2, 0x1.4f1bbcdcbfa54p+2]
+  m=1/1 l=-1 n=1 : v in [0x1p+3, 0x1p+3]
+  m=1/1 l=+0 n=0 : v in [0x1p+2, 0x1p+2]
+  m=1/1 l=+0 n=1 : v in [0x1.b504f333f9de6p+2, 0x1.b504f333f9de7p+2]
+  m=1/1 l=+1 n=0 : v in [0x1.8p+2, 0x1.8p+2]
+  m=1/1 l=+1 n=1 : v in [0x1.1360ad118567cp+3, 0x1.1360ad118567dp+3]
+  m=2/1 l=-2 n=0 : v in [0x1.23f07b357f683p+3, 0x1.23f07b357f684p+3]
+  m=2/1 l=-2 n=1 : v in [0x1.8p+3, 0x1.8p+3]
+  m=2/1 l=-1 n=0 : v in [0x1.ddb3d742c2655p+2, 0x1.ddb3d742c2656p+2]
+  m=2/1 l=-1 n=1 : v in [0x1.4f1bbcdcbfa53p+3, 0x1.4f1bbcdcbfa54p+3]
+  m=2/1 l=+0 n=0 : v in [0x1.8p+2, 0x1.8p+2]
+  m=2/1 l=+0 n=1 : v in [0x1.23f07b357f683p+3, 0x1.23f07b357f684p+3]
+  m=2/1 l=+1 n=0 : v in [0x1p+3, 0x1p+3]
+  m=2/1 l=+1 n=1 : v in [0x1.5cc470a049097p+3, 0x1.5cc470a049098p+3]
+  Marginal l=-1, n=0, m=1/6:  s in [0x1.ffffffffffffep-1, 0x1.0000000000001p+0] (contains 1)
+  Non-L2   l=-1, n=0, m=1/10: s in [0x1.7b0a3ae1998ccp-1, 0x1.7b0a3ae1998cfp-1] (< 1)
+  L2       l=-1, n=0, m=1/4:  s in [0x1.47e0f66afed06p+0, 0x1.47e0f66afed08p+0] (> 1)
+=== 2. sech^2 Lower-Bound Polynomial & Outer-Cap Certificate (v=17/4) ===
+  P[0] = 1/100  iv in [0x1.47ae147ae14p-7, 0x1.47ae147ae16p-7]  >0? YES
+  P[1] = 1327/40000  iv in [0x1.0fc504816ee8p-5, 0x1.0fc504816f18p-5]  >0? YES
+  P[2] = 137/2000  iv in [0x1.189374bc6a76p-4, 0x1.189374bc6a88p-4]  >0? YES
+  P[3] = 1027/120000  iv in [0x1.187080e330fp-7, 0x1.187080e3311cp-7]  >0? YES
+  P[4] = 41/1120  iv in [0x1.2be2be2be2bd4p-5, 0x1.2be2be2be2bfp-5]  >0? YES
+  P[5] = 18883/3360000  iv in [0x1.704ef48cfafcp-8, 0x1.704ef48cfafd6p-8]  >0? YES
+  P[6] = 11/10500  iv in [0x1.12a0863158d81p-10, 0x1.12a0863158d83p-10]  >0? YES
+  Outer cap R=10: K(10) in [0x1.6b34ccccccccap+12, 0x1.6b34cccccccd1p+12], cosh^2(10) >= 0x1.16fa543392a27p+26, ext_floor in [0x1.329967da9738p-5, 0x1.329967da979p-5] (> 0.03)
+=== 3. sech^2 Upper-Bound Factorial-Tail Certificate (v=219/50, J=6) ===
+  T_{J+1}/T_J = 4/91 <= 1/20? YES
+  K_bound = 10385663/6320160  iv in [0x1.a4aca7ad7db36p+0, 0x1.a4aca7ad7db3bp+0]
+  RHS     = 10293/6250  iv in [0x1.a599ed7c6fbccp+0, 0x1.a599ed7c6fbdap+0]
+  K_bound < RHS? YES
+=== 4. Paired Control and Sabotage Tests (6/6 Pairs) ===
+  [CONTROL] Unsabotaged baseline certificate: PASS
+  [SABOTAGE 1] Lower v=43/10 (> 4.279):             REJECTED
+  [SABOTAGE 2] Lower b=1/5 (breaks P[1]):           REJECTED
+  [SABOTAGE 3] Upper v=217/50 (v^2/5-v/2 < K_bound): REJECTED
+  [SABOTAGE 4] Upper J=4 (ratio 1/15 > 1/20):       REJECTED
+  [SABOTAGE 5] Marginal s>1 at m=1/10, l=-1:        REJECTED
+  [SABOTAGE 6] Broken pairing v_n(-l-2)=v_n(l):     REJECTED
+  All 6/6 paired control+sabotage tests PASSED.
+
+ALL C99 ZERO-LIBM INTERVAL CERTIFICATES PASSED (FMA=0).

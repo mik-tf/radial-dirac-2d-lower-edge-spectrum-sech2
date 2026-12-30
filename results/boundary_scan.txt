@@ -1,0 +1,31 @@
+# Adversarial Boundary-Hypothesis Scan
+
+Paper: Exact lower-edge threshold spectrum, endpoint classification, and certified hyperbolic-secant enclosure for two-dimensional radial massive Dirac wells
+Date: 2026-12-30
+Status: PASS
+
+## Boundary and Edge-Case Checks
+
+1. Massless limit (m -> 0+ in Theorems 1 and 2):
+   - Theorem 1 requires m > 0. At m = 0, the spectral gap [-m, m] collapses to E = 0, s = |l + 1|, and v_n(l) = 2n + |l| + 1 + |l + 1| = 2n + 2l + 2 (for l >= 0) or 2n + 2|l| (for l <= -1).
+   - Theorem 2 requires m > 0. At m = 0, for l = 0 we have s = 1 and g(r) ~ C/r (non-L2), for l = -1 we have s = 0 and f(r) ~ C/r (non-L2), and for l <= -2 the leading coefficient (1 + s + l) = 1 + (|l|-1) - |l| = 0 cancels, restoring integrability. Thus m > 0 is sharp for the universal non-vanishing lower-component coefficient 1 + s + l > 0.
+
+2. Critical angular channel l = -1 endpoint transition (Theorem 2):
+   - For l != -1, (l + 1)^2 >= 1, so s = sqrt((l + 1)^2 + 2mv) > 1 holds automatically for all m > 0, v > 0.
+   - For l = -1, s = sqrt(2mv), and marginal_iff (Lean 4) proves s > 1 iff 2m(A + 1) > 1 where A = 2n + 2.
+   - At m = 1/(2(A + 1)) (e.g., m = 1/6 at n = 0), s = 1 exactly, giving f(r) ~ C r^{-2} (in L2(r dr)) and g(r) ~ C' r^{-1} (logarithmic norm divergence on [1, inf)).
+   - At m = 0.1 < 1/6 (n = 0), v_0(-1) = 2.74031242 and s = 0.74031242 < 1 (strictly non-L2 threshold spinor).
+
+3. Essential floor and coupling threshold v -> 2m+ (Theorem 3):
+   - For 0 < v <= 2m and 0 < W(r) <= 1, the potential term 2m - v W(r) >= 0 everywhere on (0, inf), so H_v[f] >= 0 for all regular compact tests and the negative Morse index is 0.
+   - At exact Lorentzian threshold roots v = v_n(l), dim ker H_v = 1 (L2 for s > 1) and the strict negative index counts #{n >= 0 : v_n(l) < v}. Away from threshold roots, the gap Schur-complement negative index at E = -m + delta (0 < delta < 2m) converges to that of H_v as delta -> 0+.
+
+4. Short-range sech^2 endpoint vs gap limit (Theorems 3 and 4):
+   - For W(r) = sech^2(r) at l = 0, E = -m, the outer spinor satisfies f' = -v sech^2(r) g and g' + g/r = (v sech^2(r) - 2m) f, so along any decaying f(r) -> 0 branch we have g = O(r), f = O(r exp(-2r)), and rg(r) -> C (where C = 0 forces f = g = 0), yielding g ~ C/r (marginal logarithmic divergence at E = -m).
+   - Theorem 4 therefore certifies the gap-crossing threshold via H_{v,delta} for small delta > 0:
+     * Lower bound v = 17/4 = 4.25: Lean 4 (lower_multiplier_deriv, lower_residual_pos), C99, and Fraction checks confirm P(x) > 0 for all x >= 0 (with P(0) = 1/100 > 0), and continuous outer tail cap at R = 10 preserves residual >= 0.8166 (approx 0.816670) > 0.03, surviving both delta -> 0^+ and perturbation to v = 17/4 + eps (with eps = delta_0 = eta/(4M) leaving residual >= eta/2 > 0 a.e.).
+     * Upper bound v = 219/50 = 4.38: Lean 4 (upper_tail_ratio, upper_energy_neg), C99, and mpmath confirm K_bound = 10385663/6320160 < 10293/6250 = v^2/5 - v/2, and compact cutoff at sufficiently large R preserves H_{v,delta} < 0 for slightly smaller v'' < 219/50 and all delta > 0.
+   - Monotonicity comparison cosh(r) >= sqrt(1 + r^2) (strict for r > 0) gives W_sech2(r) <= W_Lor(r), hence v_0^{sech^2}(0) >= v_0^{Lor}(0) = 4.0, consistent with 4.25 < 4.2792579 (R = 40, delta = 1e-4) < 4.38.
+
+5. Channel pairing exclusivity (Theorem 1):
+   - Checked parity/cancellation condition l_1 != l_2, l_1 + l_2 = -2 for all tested pairs (l, -l-2) with l >= 0.

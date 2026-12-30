@@ -1,0 +1,62 @@
+{
+  "ok": true,
+  "challenge": "lean/Challenge.lean",
+  "sha256": "9c275299d861e52d879781d797c39305ed6e2176d7e6f1f06a62dbc37dd8aa95",
+  "lines": 77,
+  "theorems": [
+    "RadialDirac2D.jacobi_pullback",
+    "RadialDirac2D.truncation_iff",
+    "RadialDirac2D.paired_channels",
+    "RadialDirac2D.marginal_iff",
+    "RadialDirac2D.lower_multiplier_deriv",
+    "RadialDirac2D.lower_residual_pos",
+    "RadialDirac2D.upper_tail_ratio",
+    "RadialDirac2D.upper_energy_neg"
+  ],
+  "modules": [
+    "RadialDirac2D"
+  ],
+  "axioms": {
+    "RadialDirac2D.jacobi_pullback": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RadialDirac2D.truncation_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RadialDirac2D.paired_channels": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RadialDirac2D.marginal_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RadialDirac2D.lower_multiplier_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RadialDirac2D.lower_residual_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RadialDirac2D.upper_tail_ratio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RadialDirac2D.upper_energy_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errors": []
+}

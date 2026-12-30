@@ -1,0 +1,35 @@
+=== 1. SymPy Exact Symbolic Derivations (Zero Residual) ===
+  l=-3 (h=3, u=3): elimination + Jacobi pullback == 0
+  l=-2 (h=2, u=2): elimination + Jacobi pullback == 0
+  l=-1 (h=1, u=1): elimination + Jacobi pullback == 0
+  l=+0 (h=0, u=0): elimination + Jacobi pullback == 0
+  l=+1 (h=1, u=0): elimination + Jacobi pullback == 0
+  l=+2 (h=2, u=0): elimination + Jacobi pullback == 0
+  l=+3 (h=3, u=0): elimination + Jacobi pullback == 0
+  Pointwise completion-of-the-square & symbolic K(r) differentiation verified == 0!
+
+=== 2. 50-Digit mpmath Cross-Checks (dps=50) ===
+  50-digit pairing + Gaussian K=1.64325946941066075 (matches series to <1e-45)
+
+=== 3. Pure-Python RK45 Radial ODE Shooting & Gap Limit ===
+  Lor m=0.5, l=-2: num=[5.5615534, 8.0000003] exact=[5.5615528, 8.0]
+  Lor m=0.5, l=-1: num=[4.0000106, 6.5615551] exact=[4.0, 6.5615528]
+  Lor m=0.5, l=+0: num=[3.0000035, 5.5615538] exact=[3.0, 5.5615528]
+  Lor m=0.5, l=+1: num=[5.0, 7.3722813] exact=[5.0, 7.3722813]
+  Lor m=1.0, l=-2: num=[6.8284271, 9.4641016] exact=[6.8284271, 9.4641016]
+  Lor m=1.0, l=-1: num=[5.236068, 8.0] exact=[5.236068, 8.0]
+  Lor m=1.0, l=+0: num=[4.0, 6.8284271] exact=[4.0, 6.8284271]
+  Lor m=1.0, l=+1: num=[6.0, 8.6055513] exact=[6.0, 8.6055513]
+  Lor m=2.0, l=-2: num=[9.1231056, 12.0] exact=[9.1231056, 12.0]
+  Lor m=2.0, l=-1: num=[7.4641016, 10.472136] exact=[7.4641016, 10.472136]
+  Lor m=2.0, l=+0: num=[6.0, 9.1231056] exact=[6.0, 9.1231056]
+  Lor m=2.0, l=+1: num=[8.0, 10.8989795] exact=[8.0, 10.8989795]
+  Gap limit m=1, l=0, pot=lor  : d=1e-01->3.8498018, d=1e-02->3.9849995, d=1e-03->3.9985000, d=1e-04->3.9998500
+  Gap limit m=1, l=0, pot=sech2: d=1e-01->4.1150498, d=1e-02->4.2614355, d=1e-03->4.2774751, d=1e-04->4.2792579
+
+=== 4. Exact Rational sech^2 Enclosure (m=1, l=0) ===
+  Lower v=17/4 (4.25): P coeffs = ['1/100', '1327/40000', '137/2000', '1027/120000', '41/1120', '18883/3360000', '11/10500'] ALL > 0
+  Outer cap at R=10: K(10)=5811.3, residual floor >= 0.8166 (approx 0.816670) > 0.03
+  Upper v=219/50 (4.38): K_bound=10385663/6320160 (1.64325951) < rhs=10293/6250 (1.64688000)
+
+ALL PURE-PYTHON VERIFICATION CHECKS PASSED.

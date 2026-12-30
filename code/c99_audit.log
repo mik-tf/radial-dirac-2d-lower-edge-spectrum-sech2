@@ -1,0 +1,13 @@
+=== x86_64 Linux (GCC 13.3.0) ===
+compiler: gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+flags: -std=c99 -Wall -Wextra -Werror -ffp-contract=off -frounding-math -fno-fast-math -mno-fma -mno-80387 -fno-builtin
+FMA=0 (O0=0, O2=0)
+hwsqrt=0 (sqrtsd=0), x87_fp_ops=0, external_libm=none
+-O0 == -O2 == UBSan byte-identical SHA-256: ee3941dcd4f2ee197b5db8d79d2d7c77b4f4fc4572b0488c089adc14c29a23b3
+
+=== x86_64 Linux (GCC 15.2.0) ===
+compiler: gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+flags: -std=c99 -Wall -Wextra -Werror -ffp-contract=off -frounding-math -fno-fast-math -mno-fma -mno-80387 -fno-builtin
+FMA=0 (O0=0, O2=0)
+hwsqrt=0 (sqrtsd=0), x87_fp_ops=0, external_libm=none
+-O0 == -O2 == UBSan byte-identical SHA-256: ee3941dcd4f2ee197b5db8d79d2d7c77b4f4fc4572b0488c089adc14c29a23b3
