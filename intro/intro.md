@@ -2,7 +2,7 @@
 title: "When Planar Relativistic Electrons Dive Below the Gap: Exact Thresholds and Secant-Squared Brackets"
 author: "Michaël Perreault"
 description: "A plain-language companion to the exact lower-edge coupling spectrum, square-integrability transition, and certified sech^2 enclosure for two-dimensional radial massive Dirac wells."
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -31,7 +31,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 35P15, 35Q41, 81Q05, 81Q10.
 
-*Version 1.0, 2026-12-30. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822581](https://doi.org/10.5281/zenodo.25822581). Preprint. CC BY 4.0.*
 
 # From graphene dots to massive lower-edge diving {#sec.intro}
 

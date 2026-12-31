@@ -2,9 +2,11 @@
 
 Michaël Perreault (ORCID 0009-0003-0017-7658), Independent researcher
 
-Version 1.0, 2026-12-30.
+Version 1.0.1, 2026-12-31.
 
-(DOI to be added)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25822581.svg)](https://doi.org/10.5281/zenodo.25822581)
+
+(DOI: [10.5281/zenodo.25822581](https://doi.org/10.5281/zenodo.25822581))
 
 Exact lower-edge ($E = -m$) threshold coupling spectrum, square-integrability classification, Schur-complement crossing count, and certified rational $\mathrm{sech}^2(r)$ enclosure for a single-valley two-dimensional radial massive Dirac fermion ($m > 0$) in attractive electrostatic wells $V(r) = -v W(r)$.
 

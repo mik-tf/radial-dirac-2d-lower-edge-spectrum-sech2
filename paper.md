@@ -2,7 +2,7 @@
 title: "Exact lower-edge threshold spectrum, endpoint classification, and certified hyperbolic-secant enclosure for two-dimensional radial massive Dirac wells"
 author: "Michaël Perreault"
 description: "Closed-form lower-edge coupling ladder, all-mass channel pairing, sharp L^2 endpoint classification, Schur-complement crossing count, and certified rational sech^2 enclosure for two-dimensional radial massive Dirac wells."
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -34,7 +34,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 35P15, 35Q41, 81Q05, 81Q10.
 
-*Version 1.0, 2026-12-30. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822581](https://doi.org/10.5281/zenodo.25822581). Preprint. CC BY 4.0.*
 
 # Introduction {#sec.intro}
 
@@ -356,7 +356,7 @@ Three scope boundaries apply to these results. First, Theorems 1.1 through 1.4 t
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/radial-dirac-2d-lower-edge-spectrum-sech2; the archived DOI is added in version 1.0.1.
+The code and data are archived at https://github.com/mik-tf/radial-dirac-2d-lower-edge-spectrum-sech2 (DOI: 10.5281/zenodo.25822581).
 
 All verification scripts, Lean 4 proofs, C99 interval certifiers, archived outputs, and figure scripts accompany this manuscript in `lean/`, `code/`, `results/`, and `figures/`. The Lean 4 formalization (`lean/RadialDirac2D.lean`, statement-audit boundary `lean/Challenge.lean`, axiom check `lean/AxiomsCheck.lean`) builds under Lean 4.36.0 and passes `lake env leanchecker RadialDirac2D`. The standalone zero-`libm` C99 certifier (`code/radial_dirac_cert.c`) builds and runs via `bash code/replay.sh` under strict IEEE-754 flags (`-std=c99 -ffp-contract=off -frounding-math -fno-fast-math -mno-fma -mno-80387 -fno-builtin`), verifying `FMA=0`, `-O0 == -O2 == UBSan` byte-identity across GCC 13.3 and GCC 15.2, and one baseline plus six corrupted mutant checks. The pure-Python verification script (`code/verify_radial_dirac.py`) uses only standard libraries, `sympy`, `mpmath`, and `numpy`, and `figures/make_figures.py` and `intro/figures/make_intro_figures.py` generate all figures from `results/verified_data.json`.
 
